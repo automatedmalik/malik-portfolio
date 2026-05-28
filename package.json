@@ -1,9 +1,9 @@
 {
-  "name": "tmp-scaffold",
+  "name": "malik-portfolio",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --webpack -p 3013",
     "build": "next build",
     "start": "next start"
   },
